@@ -6,6 +6,11 @@ This project focuses on **UI flow, page‑to‑page navigation, and frontend arc
 
 ---
 
+🚀 Live Demo: 👉 https://upnit-b.github.io/Shopping-Platform-Template/
+
+
+---
+
 ## ✨ Features
 
 * 🏠 **Product Listing Page** – Browse products (Amazon‑style layout)
